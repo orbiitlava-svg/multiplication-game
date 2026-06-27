@@ -1,0 +1,196 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+body.light {
+  background: #f4f4f4;
+  color: #222;
+}
+
+body.dark {
+  background: #121212;
+  color: #f4f4f4;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 30px 15px;
+}
+
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.card {
+  background: white;
+  color: #222;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.dark .card {
+  background: #1f1f1f;
+  color: #f4f4f4;
+}
+
+.center {
+  text-align: center;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 18px;
+  margin: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  max-width: 260px;
+  margin: 25px auto 0;
+}
+
+label {
+  display: block;
+  margin-top: 18px;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+select,
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+input[type="range"] {
+  width: 100%;
+}
+
+.row {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.topPanel {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.timer {
+  width: 100%;
+  height: 22px;
+  background: #ddd;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.timerBar {
+  height: 100%;
+  background: #22c55e;
+  transition: width 1s linear;
+}
+
+.questionBox {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.questionBox h2 {
+  font-size: 42px;
+  margin: 10px 0;
+}
+
+.answers {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.answerButton {
+  font-size: 28px;
+  padding: 25px;
+  background: #334155;
+}
+
+.answerButton:hover {
+  background: #475569;
+}
+
+.answerButton.correct {
+  background: #16a34a;
+}
+
+.answerButton.wrong {
+  background: #dc2626;
+}
+
+.message {
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+}
+
+th,
+td {
+  border-bottom: 1px solid #ccc;
+  padding: 12px;
+  text-align: left;
+}
+
+.dark th,
+.dark td {
+  border-bottom: 1px solid #444;
+}
+
+@media (max-width: 600px) {
+  .answers {
+    grid-template-columns: 1fr;
+  }
+
+  .questionBox h2 {
+    font-size: 32px;
+  }
+
+  .topPanel {
+    flex-direction: column;
+  }
+}
